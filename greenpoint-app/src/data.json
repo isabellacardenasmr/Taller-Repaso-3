@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "Planta Solar Norte",
+    "location": "Buga, Valle",
+    "capacity": 420,
+    "status": "Activo",
+    "description": "Instalacion solar ubicada en zona industrial. Actualmente entrega energia estable para bodegas y oficinas cercanas."
+  },
+  {
+    "id": 2,
+    "name": "Residencial El Lago",
+    "location": "Cali, Valle",
+    "capacity": 180,
+    "status": "Mantenimiento",
+    "description": "Sistema residencial con paneles en cubierta. Se encuentra en revision por limpieza y cambio de conectores."
+  },
+  {
+    "id": 3,
+    "name": "Centro Comercial Arboleda",
+    "location": "Pereira, Risaralda",
+    "capacity": 760,
+    "status": "Activo",
+    "description": "Proyecto instalado para apoyar el consumo de zonas comunes, iluminacion y equipos de ventilacion."
+  },
+  {
+    "id": 4,
+    "name": "Granja Solar Palmira",
+    "location": "Palmira, Valle",
+    "capacity": 980,
+    "status": "Pendiente",
+    "description": "Granja solar en etapa de conexion final. Falta validar protecciones electricas antes de iniciar operacion."
+  },
+  {
+    "id": 5,
+    "name": "Hotel del Mar",
+    "location": "Santa Marta, Magdalena",
+    "capacity": 350,
+    "status": "Activo",
+    "description": "Sistema solar para reducir el consumo de red en habitaciones, recepcion y areas de servicio."
+  },
+  {
+    "id": 6,
+    "name": "Campus Universitario Univalle",
+    "location": "Cali, Valle",
+    "capacity": 640,
+    "status": "Activo",
+    "description": "Instalacion academica usada para abastecimiento parcial y para practicas de monitoreo energetico."
+  },
+  {
+    "id": 7,
+    "name": "Clinica San Rafael",
+    "location": "Manizales, Caldas",
+    "capacity": 510,
+    "status": "Mantenimiento",
+    "description": "Proyecto hospitalario con revision preventiva en inversores y tablero de transferencia."
+  },
+  {
+    "id": 8,
+    "name": "Parque Solar La Esperanza",
+    "location": "Yopal, Casanare",
+    "capacity": 1250,
+    "status": "Activo",
+    "description": "Parque solar de alta capacidad que alimenta parte de una zona rural productiva."
+  },
+  {
+    "id": 9,
+    "name": "Colegio Horizonte Verde",
+    "location": "Armenia, Quindio",
+    "capacity": 95,
+    "status": "Pendiente",
+    "description": "Proyecto educativo pendiente por aprobacion de acometida y configuracion del medidor bidireccional."
+  },
+  {
+    "id": 10,
+    "name": "Fabrica Textil Andina",
+    "location": "Medellin, Antioquia",
+    "capacity": 870,
+    "status": "Activo",
+    "description": "Sistema para proceso industrial. La generacion ayuda a disminuir costos en horarios de alta demanda."
+  },
+  {
+    "id": 11,
+    "name": "Conjunto Solar Alameda",
+    "location": "Bogota, Cundinamarca",
+    "capacity": 210,
+    "status": "Activo",
+    "description": "Paneles instalados sobre torres residenciales para areas comunes, bombas y parqueaderos."
+  },
+  {
+    "id": 12,
+    "name": "Bodega Logistica Caribe",
+    "location": "Barranquilla, Atlantico",
+    "capacity": 680,
+    "status": "Mantenimiento",
+    "description": "Instalacion en techo metalico con mantenimiento programado por ajuste de estructura y cableado."
+  },
+  {
+    "id": 13,
+    "name": "Estacion de Servicio Solar 1",
+    "location": "Ibague, Tolima",
+    "capacity": 145,
+    "status": "Activo",
+    "description": "Sistema para cubrir parte del consumo de tienda, luminarias y equipos administrativos."
+  },
+  {
+    "id": 14,
+    "name": "Planta Avicola La Campina",
+    "location": "Tulua, Valle",
+    "capacity": 530,
+    "status": "Pendiente",
+    "description": "Proyecto productivo en espera de pruebas de arranque y autorizacion de conexion."
+  },
+  {
+    "id": 15,
+    "name": "Edificio Administrativo Central",
+    "location": "Popayan, Cauca",
+    "capacity": 260,
+    "status": "Activo",
+    "description": "Instalacion urbana para cubrir consumo de oficinas, salas de reuniones y servidores basicos."
+  },
+  {
+    "id": 16,
+    "name": "Mercado Campesino Solar",
+    "location": "Neiva, Huila",
+    "capacity": 320,
+    "status": "Activo",
+    "description": "Sistema para refrigeracion, iluminacion y puntos de venta en una plaza de mercado."
+  },
+  {
+    "id": 17,
+    "name": "Ecohostal Montanas",
+    "location": "Salento, Quindio",
+    "capacity": 85,
+    "status": "Mantenimiento",
+    "description": "Proyecto turistico en revision por bajo rendimiento durante dias de alta humedad."
+  },
+  {
+    "id": 18,
+    "name": "Terminal de Transportes Sur",
+    "location": "Pasto, Narino",
+    "capacity": 440,
+    "status": "Activo",
+    "description": "Sistema solar instalado para reducir consumo en salas de espera, taquillas y alumbrado exterior."
+  },
+  {
+    "id": 19,
+    "name": "Unidad Deportiva El Sol",
+    "location": "Monteria, Cordoba",
+    "capacity": 390,
+    "status": "Pendiente",
+    "description": "Proyecto municipal pendiente por instalacion de sensores y pruebas de monitoreo."
+  },
+  {
+    "id": 20,
+    "name": "Centro Empresarial Verde",
+    "location": "Bucaramanga, Santander",
+    "capacity": 615,
+    "status": "Activo",
+    "description": "Sistema instalado sobre cubierta para apoyar consumo de oficinas y locales comerciales."
+  },
+  {
+    "id": 21,
+    "name": "Planta Solar Rio Claro",
+    "location": "Honda, Tolima",
+    "capacity": 1120,
+    "status": "Activo",
+    "description": "Campo solar con varias cadenas de paneles conectadas a inversores de media potencia."
+  },
+  {
+    "id": 22,
+    "name": "Hospital Regional del Norte",
+    "location": "Cucuta, Norte de Santander",
+    "capacity": 735,
+    "status": "Mantenimiento",
+    "description": "Sistema critico con revision de protecciones, limpieza de modulos y chequeo de respaldo."
+  },
+  {
+    "id": 23,
+    "name": "Biblioteca Publica Solar",
+    "location": "Tunja, Boyaca",
+    "capacity": 120,
+    "status": "Activo",
+    "description": "Instalacion pequena para apoyar iluminacion, computadores y equipos de consulta."
+  },
+  {
+    "id": 24,
+    "name": "Invernadero AgroSol",
+    "location": "Rionegro, Antioquia",
+    "capacity": 480,
+    "status": "Pendiente",
+    "description": "Sistema agricola pendiente por configuracion de controladores y validacion de tableros."
+  },
+  {
+    "id": 25,
+    "name": "Puerto Seco Solar",
+    "location": "Cartagena, Bolivar",
+    "capacity": 900,
+    "status": "Activo",
+    "description": "Proyecto logistico para alimentar bodegas, oficinas y zonas de cargue durante el dia."
+  },
+  {
+    "id": 26,
+    "name": "Residencial Los Ocobos",
+    "location": "Villavicencio, Meta",
+    "capacity": 205,
+    "status": "Activo",
+    "description": "Sistema residencial comunitario para zonas sociales, porteria y bombas hidraulicas."
+  },
+  {
+    "id": 27,
+    "name": "Planta de Tratamiento Solar",
+    "location": "Sincelejo, Sucre",
+    "capacity": 570,
+    "status": "Mantenimiento",
+    "description": "Instalacion en mantenimiento por revision de tableros y actualizacion del sistema de monitoreo."
+  },
+  {
+    "id": 28,
+    "name": "Escuela Rural Nueva Energia",
+    "location": "Leticia, Amazonas",
+    "capacity": 75,
+    "status": "Activo",
+    "description": "Proyecto rural que permite operar iluminacion, computadores y equipos basicos de aprendizaje."
+  },
+  {
+    "id": 29,
+    "name": "Centro de Datos Cero Carbono",
+    "location": "Bogota, Cundinamarca",
+    "capacity": 1320,
+    "status": "Pendiente",
+    "description": "Instalacion de alta demanda pendiente por pruebas de integracion con respaldo electrico."
+  },
+  {
+    "id": 30,
+    "name": "Zona Franca Solar Pacifico",
+    "location": "Buenaventura, Valle",
+    "capacity": 1185,
+    "status": "Activo",
+    "description": "Sistema industrial para apoyar operaciones de bodegas, oficinas y equipos de seguridad."
+  }
+]
